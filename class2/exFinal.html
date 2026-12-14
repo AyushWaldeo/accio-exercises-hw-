@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Game Dashboard</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .section {
+      padding: 20px;
+      margin-bottom: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 350px;
+    }
+
+    button, input {
+      padding: 10px;
+      margin: 5px 0;
+    }
+
+    .result {
+      font-weight: bold;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="heading">Mini Game Dashboard</h1>
+
+  <div class="section">
+    <h2>Counter</h2>
+    <p id="counter" class="result">0</p>
+
+    <button id="increaseBtn">Increase</button>
+    <button id="decreaseBtn">Decrease</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <div class="section">
+    <h2>Random Number</h2>
+    <p id="randomResult" class="result">?</p>
+
+    <button id="randomBtn">Generate</button>
+  </div>
+
+  <div class="section">
+    <h2>Username Preview</h2>
+
+    <input
+      type="text"
+      id="username"
+      placeholder="Enter username"
+    >
+
+    <p id="preview">Your name will appear here.</p>
+  </div>
+
+  <script src="exFinal.js">
+    // Write your JavaScript here
+  </script>
+
+</body>
+</html>
