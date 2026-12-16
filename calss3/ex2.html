@@ -1,90 +1,53 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Playlist Navigator</title>
+    <meta charset="UTF-8">
+    <title>Movie Collection</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
-            padding: 30px;
-            background: #f8fafc;
+            background: #f1f5f9;
+            padding: 40px;
         }
 
-        #playlist {
-            max-width: 450px;
+        .container {
+            max-width: 500px;
+            margin: auto;
             background: white;
-            padding: 20px;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .movie-card {
+            background: #ede9fe;
+            padding: 18px;
+            margin-top: 15px;
             border-radius: 10px;
+            border-left: 5px solid #7c3aed;
         }
 
-        .song {
-            padding: 15px;
-            background: #e2e8f0;
-            margin: 10px 0;
-            border-radius: 8px;
-        }
-
-        .active {
-            background: #bbf7d0;
-            border: 2px solid #16a34a;
-        }
-
-        button {
-            padding: 10px 15px;
-            margin: 10px 5px 10px 0;
-            cursor: pointer;
-        }
-
-        #output {
-            background: #dbeafe;
-            padding: 15px;
-            margin-top: 20px;
+        .movie-card h3 {
+            margin-top: 0;
         }
     </style>
 </head>
 <body>
 
-    <h1>My Playlist</h1>
+    <div class="container">
+        <h2>My Movie Collection</h2>
 
-    <div id="playlist">
-
-        <div class="song active">
-            <h3>Perfect</h3>
-            <p>Ed Sheeran</p>
+        <div id="movieContainer">
+            <!-- Movie card should appear here -->
         </div>
-
-        <div class="song">
-            <h3>Believer</h3>
-            <p>Imagine Dragons</p>
-        </div>
-
-        <div class="song">
-            <h3>Memories</h3>
-            <p>Maroon 5</p>
-        </div>
-
-        <div class="song">
-            <h3>Counting Stars</h3>
-            <p>OneRepublic</p>
-        </div>
-
-        <div class="song">
-            <h3>Shape of You</h3>
-            <p>Ed Sheeran</p>
-        </div>
-
     </div>
 
-    <button id="first">First Song</button>
-    <button id="previous">Previous</button>
-    <button id="next">Next</button>
-    <button id="last">Last Song</button>
+    <script src="ex2.js">
+        // Write your JavaScript here
 
-    <div id="output">
-        Currently playing: Perfect
-    </div>
 
-    <script src="ex2.js"></script>
+    </script>
 
 </body>
 </html>

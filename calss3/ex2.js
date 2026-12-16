@@ -1,59 +1,36 @@
-// **Concepts:** `firstElementChild`, `lastElementChild`, `nextElementSibling`, `previousElementSibling`
+// **Concept:** `createElement()` and `appendChild()`
 
-// Initially, the first song should be highlighted.
+// **Task:**
 
-const playlist = document.getElementById('playlist');
-const firstSong = playlist.firstElementChild;
-firstSong.classList.add('active');
-// 2. Create a First Song button:
-//     - Use `firstElementChild` to select the first song.
+// Create a movie card dynamically and display it inside the movie container.
 
-let categories = document.getElementById('playlist');
-let fsong = document.getElementById('first');
-fsong.addEventListener('click', function (event) {
-    categories.firstElementChild.classList.add('active');
-    console.log(categories.firstElementChild);
-});
-// 3. Create a Last Song button:
-//     - Use `lastElementChild` to select the last song.
+// **Requirements:**
 
-let lsong = document.getElementById('last');
-lsong.addEventListener('click', function (event) {
-    categories.lastElementChild.classList.add('active');
-    console.log(categories.lastElementChild);
-});
+// 1. Create a new `div` for the movie card.
+const div=document.createElement('div');
+console.log(div);
 
-// i want that when i click on the next button it should highlight the next song and remove the highlight from the previous song.
+// 2. Assign it the class `movie-card`.
 
-// 4. Create a Next button:
-//     - Use `nextElementSibling` to navigate to the next song.
+div.className="movie-card.";
 
-let nextSong = document.getElementById('next');
-nextSong.addEventListener('click', function (event) {
-    let activeSong = document.querySelector('.active');
-    let nextSong = activeSong.nextElementSibling;
-    if (nextSong) {
-        activeSong.classList.remove('active');
-        nextSong.classList.add('active');
-    }
-});
+// 3. Create an `h3` element containing `"Interstellar"`.
 
-// 5. Create a Previous button:
-//     - Use `previousElementSibling` to navigate to the previous song.
-let prevSong = document.getElementById('previous');
-prevSong.addEventListener('click', function (event) {
-    let activeSong = document.querySelector('.active');
-    let prevSong = activeSong.previousElementSibling;
-    if (prevSong) {
-        activeSong.classList.remove('active');
-        prevSong.classList.add('active');
-    }
-});
+const h3=document.createElement('h3');
+h3.textContent="Interstellar";
+console.log(h3);
+// 4. Create a paragraph containing `"Genre: Science Fiction"`.
 
-// Remove the highlight from the previously selected song.
-function deselectPrevious() {
-    const activeSong = document.querySelector('.active');
-    if (activeSong) {
-        activeSong.classList.remove('active');
-    }
-}
+const paragraph=document.createElement('p');
+paragraph.textContent="Genre: Science Fiction";
+console.log(paragraph);
+// 5. Add both elements inside the movie card.
+
+div.append(h3 ,paragraph);
+// 6. Add the completed movie card to the movie container.
+
+const movieContainer=document.getElementById('movieContainer');
+movieContainer.append(div);
+// 7. The movie card should appear on the webpage.
+
+// done ;
